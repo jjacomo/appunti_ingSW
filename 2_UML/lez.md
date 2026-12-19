@@ -238,7 +238,7 @@ Poi ci sarebbero anche queste fasi:
 
 ### Realizzazione dei casi d'uso
 
-Come prima con la interfaccia 
+Come prima con la interfaccia
 
 Ora stiamo facendo un paio di esercizi sui casi d'uso.
 Esercizio negozio articoli per la casa. Evidenziamo gli aspetti statici, dinamici o funzionali nel testo.
@@ -257,7 +257,7 @@ Oggi vediamo
 
 p.38 (19 nel pdf).
 
-Ce ne sono di due tipi: 
+Ce ne sono di due tipi:
 * diagramma delle classi di analisi (alto livello)
 * diagramma delle classi di progettazione (livello piu' preciso, devo prendere delle decisioni per avvicinarmi all'implementazione)
 
@@ -267,9 +267,6 @@ Descrive la `struttura` del dominio applicativo (no aspetti dinamici).
 
 Come abbiamo gia' detto le specifiche statiche tendono ad essere gli stessi nel tempo.
 Quindi un software che si basa su un diagramma delle classi solitamente vive di piu'
-
-Come abbiamo gia' detto le specifiche statiche tendono ad essere gli stessi nel tempo.
-Quindi un software che si basa su un diagramma delle classi solitamente vive di piu'.
 
 ![Classe](./umlClassi.png)
 
@@ -395,7 +392,7 @@ Coinvolgono 3 o piu classi. Corrispondono a triple (quadruple, ...) di OID.
 Una ternarie e' falsa se ce' un ramo con molteplicita' 1 (potrei usare 2 binarie). Molteplicita' di 'andata' si intende, cioe' quelle che partono da una classe e vanno alle altre n-1.
 Si assume che le ternarie siano sempre vere, quindi le molteplicita' sono sempre ad asterisco (quindi si omettono).
 ![Ternaria](./ternaria.png)
-Quindi tutte le molteplicita' di andata sono *, infatti a un AUla corrispondono tanti corsi e GiorniEdOre.
+Quindi tutte le molteplicita' di andata sono *, infatti a un AUla corrispondono tanti Corsi e GiorniEdOre.
 Per capire se una ternaria e' una vera ternaria quindi devo guardare le molteplicita' di andata.
 Quelle che sono disegnate li' allora sono molteplicita' di ritorno. Ad esempio perche' su GiornoEOra c' *?
 Immagina di fissare un Aula e un Corso, si possono verificare in giorni diversi, quindi ci va *. Tipo IngSW in aula 3.4 c'e' sia il martedi' che il venerdi'.
@@ -736,7 +733,7 @@ e infine la linea di vita di una istanza della classe libro (che ha come titolo 
 Il primo oggetto che si attiva e' utente (lo vedi dal rettangolo bianco).
 L'utente per prima cosa invoca richiedi("UML") (chiama richiedi passandoci dentro UML (vuole quel libro)).
 Manda un messaggio sincrono, quindi resta in attesa e quindi il rettangolo bianco rimane (e' attivo).
-Quando l'oggetto richiesta prestito riceve la chiamata si attiva, inizia il rettangolo bianco. 
+Quando l'oggetto richiestaPrestito riceve la chiamata si attiva, inizia il rettangolo bianco. 
 L'attivazione annidata che vedi poi significa che richiestaPrestito manda a se stesso un messaggio dicendo trova("UML").
 L'oggetto poi viene trovato, trova("UML") ritorna. A questo punto richiestaPrestito manda un messaggio al Libro UML chiamando in Prestito.
 Il libro allora crea un oggetto Prestito e iniziano i messaggi di ritorno a cascata.

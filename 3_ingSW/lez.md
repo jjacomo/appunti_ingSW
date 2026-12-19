@@ -99,6 +99,7 @@ Ogni nodo e' una istruzione. Ogni istruzione porta in fondo (albero). Aggiungi u
 Il numero ciclomatico cosi' calcolato ti da un idea sulla complessita'.
 
 * Formula di Mills: ti permette di calcolare il numero ciclomatico senza disegnare il grafo.
+FACICLISSIMO, CONTA IL NUMERO DI IF E DI FOR/WHILE E POI FAI +1.
 
 [La complessita' ciclomatica di un modulo non dovrebbe superare il valore 10!]
 E' piu' facile da mantenere, fai meno errori...
@@ -243,7 +244,7 @@ RUP = programma che gestisce UP
 
 NOn ne posso piu'
 Ogni flusso di lavoro ha 4 fasi.
-Le fasi sono sequenziali, I flusis no.
+Le fasi sono sequenziali, I flussi no.
 In ogniw
 
 ---

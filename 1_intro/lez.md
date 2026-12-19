@@ -185,14 +185,14 @@ Studente e docente sono Persone (sono sottoinsiemi di persona).
 
 ### Aggregazione
 
-Un oggetto puo' essere composto da altri oggetti.
+Un oggetto puo' essere composto da altri oggetti: "part of".
 Una macchina e' fatta da ruote, motore, volante, ...
-* Sono le `relazioni` del diagramma ER (con scritto "e' parte di").
 
 ### Associazioni
 
 Oltre ai meccanismi citati è importante modellare le associazioni che sussistono fra le varie classi
 Diverse persone possono lavorare per diverse aziende.
+* Sono le `associazioni` del diagramma ER (con scritto "e' parte di").
 
 
 ## Linguaggi per la specifica dei requisiti
